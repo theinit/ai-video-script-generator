@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Script Generator",
+  "description": "An application to generate all the necessary content for a final AI-generated video. It starts with an initial image, takes a story outline (beginning, middle, end), and produces a script with scenes, each having an initial and final image, and a suitable prompt for a video generation AI.",
+  "requestFramePermissions": []
+}
